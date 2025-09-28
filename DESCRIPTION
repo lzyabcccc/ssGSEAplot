@@ -19,3 +19,5 @@ Imports:
     easyTCGA,
     dplyr
 LazyData: true
+URL: https://github.com/lzyabcccc/ssGSEAplot
+BugReports: https://github.com/lzyabcccc/ssGSEAplot/issues
